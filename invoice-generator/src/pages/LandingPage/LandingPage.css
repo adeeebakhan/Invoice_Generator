@@ -1,0 +1,195 @@
+/* Add to existing LandingPage.css */
+
+/* Gradient background overlay */
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #4577f2 0%, #6a9dfd 100%);
+  opacity: 0.95;
+  z-index: 0;
+}
+
+.hero-section > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* CTA Buttons animation on hover */
+.hero-section .btn {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Text shadow for better readability */
+.hero-section h1,
+.hero-section p.lead {
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* Responsive typography */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-section p.lead {
+    font-size: 1.1rem;
+  }
+
+  .section-heading {
+    font-size: 2rem;
+  }
+}
+
+/* Section background transition */
+.custom-section {
+  transition: background-color 0.5s ease;
+}
+
+/* Extra padding for large screens */
+@media (min-width: 1200px) {
+  .hero-section {
+    padding: 120px 80px;
+  }
+}
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa; /* Light background for the page */
+}
+
+/* Custom styles for the section */
+.custom-section {
+    padding-top: 3rem; /* py-5 equivalent */
+    padding-bottom: 3rem; /* py-5 equivalent */
+    background-color: #f8f9fa; /* bg-light equivalent */
+}
+
+.section-heading {
+    color: #343a40; /* Dark text for heading */
+    margin-bottom: 3rem; /* mb-5 equivalent */
+    font-size: 2.5rem; /* display-5 equivalent */
+    font-weight: 700; /* fw-bold equivalent */
+}
+
+.container {
+    max-width: 1140px; /* Bootstrap container max-width */
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: -12px; /* g-4 equivalent */
+    margin-right: -12px; /* g-4 equivalent */
+    justify-content: center; /* justify-content-center equivalent */
+}
+
+.col-md-6 {
+    flex: 0 0 auto;
+    width: 100%; /* Default to full width on small screens */
+    padding-left: 12px; /* g-4 equivalent */
+    padding-right: 12px; /* g-4 equivalent */
+    margin-bottom: 24px; /* Space between cards on small screens */
+}
+
+@media (min-width: 768px) { /* md breakpoint */
+    .col-md-6 {
+        width: 50%;
+    }
+}
+
+@media (min-width: 992px) { /* lg breakpoint */
+    .col-lg-3 {
+        width: 25%;
+    }
+    .col-md-6 {
+        width: 25%; /* Override for lg-3 */
+    }
+}
+
+.d-flex {
+    display: flex;
+}
+
+.step-card {
+    background-color: #fff; /* Default white background */
+    border-radius: 0.75rem; /* Rounded corners */
+    padding: 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Subtle shadow */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-grow: 1; /* Make cards expand to fill available height */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #e0e0e0; /* Light border */
+}
+
+.step-card:hover {
+    transform: translateY(-5px); /* Slight lift on hover */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12); /* Enhanced shadow on hover */
+}
+
+.step-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem; /* Large number */
+    font-weight: 700;
+    color: #fff; /* White text */
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Shadow for the icon */
+}
+
+/* Specific colors for each step icon */
+.row > div:nth-child(1) .step-icon {
+    background-color: #007bff; /* Blue */
+}
+.row > div:nth-child(2) .step-icon {
+    background-color: #28a745; /* Green */
+}
+.row > div:nth-child(3) .step-icon {
+    background-color: #ffc107; /* Yellow */
+}
+.row > div:nth-child(4) .step-icon {
+    background-color: #17a2b8; /* Cyan/Teal */
+}
+
+/* Specific background shades for each step card */
+.row > div:nth-child(1) .step-card {
+    background-color: #e6f2ff; /* Very light blue */
+}
+.row > div:nth-child(2) .step-card {
+    background-color: #e6ffe6; /* Very light green */
+}
+.row > div:nth-child(3) .step-card {
+    background-color: #fff9e6; /* Very light yellow */
+}
+.row > div:nth-child(4) .step-card {
+    background-color: #e6f9ff; /* Very light cyan */
+}
+
+
+.step-card h5 {
+    font-size: 1.25rem; /* mb-2 equivalent */
+    font-weight: 600; /* fw-bold equivalent */
+    color: #343a40;
+    margin-bottom: 0.5rem;
+}
+
+.step-card p {
+    font-size: 1rem;
+    color: #6c757d;
+    line-height: 1.5;
+}
